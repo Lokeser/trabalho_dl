@@ -1,0 +1,18 @@
+Relatório de Classificação para MiniVGG
+
+              precision    recall  f1-score   support
+
+       Aviao       0.78      0.84      0.81      1000
+   Automovel       0.86      0.91      0.88      1000
+     Passaro       0.78      0.64      0.71      1000
+        Gato       0.60      0.61      0.61      1000
+       Cervo       0.76      0.74      0.75      1000
+    Cachorro       0.69      0.70      0.70      1000
+        Sapo       0.88      0.80      0.84      1000
+      Cavalo       0.81      0.86      0.83      1000
+       Navio       0.88      0.88      0.88      1000
+    Caminhao       0.83      0.88      0.86      1000
+
+    accuracy                           0.79     10000
+   macro avg       0.79      0.79      0.79     10000
+weighted avg       0.79      0.79      0.79     10000

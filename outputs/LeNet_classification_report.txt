@@ -1,0 +1,18 @@
+Relatório de Classificação para LeNet
+
+              precision    recall  f1-score   support
+
+       Aviao       0.69      0.78      0.73      1000
+   Automovel       0.81      0.84      0.83      1000
+     Passaro       0.57      0.62      0.59      1000
+        Gato       0.51      0.49      0.50      1000
+       Cervo       0.67      0.63      0.65      1000
+    Cachorro       0.59      0.59      0.59      1000
+        Sapo       0.80      0.74      0.77      1000
+      Cavalo       0.78      0.73      0.76      1000
+       Navio       0.76      0.84      0.80      1000
+    Caminhao       0.84      0.72      0.78      1000
+
+    accuracy                           0.70     10000
+   macro avg       0.70      0.70      0.70     10000
+weighted avg       0.70      0.70      0.70     10000

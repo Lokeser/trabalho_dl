@@ -1,0 +1,18 @@
+Relatório de Classificação para AlexNet
+
+              precision    recall  f1-score   support
+
+       Aviao       0.78      0.76      0.77      1000
+   Automovel       0.91      0.82      0.86      1000
+     Passaro       0.63      0.62      0.63      1000
+        Gato       0.48      0.59      0.53      1000
+       Cervo       0.66      0.67      0.67      1000
+    Cachorro       0.61      0.65      0.63      1000
+        Sapo       0.87      0.66      0.75      1000
+      Cavalo       0.77      0.77      0.77      1000
+       Navio       0.83      0.84      0.83      1000
+    Caminhao       0.77      0.84      0.81      1000
+
+    accuracy                           0.72     10000
+   macro avg       0.73      0.72      0.73     10000
+weighted avg       0.73      0.72      0.73     10000
